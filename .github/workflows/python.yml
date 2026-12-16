@@ -2,8 +2,8 @@ name: TomTom Traffic Data Extractor
 
 on:
   schedule:
-    # Runs every 1 hour at minute 0 (24 runs/day)
-    - cron: '0 * * * *'
+    # Runs every 30 minutes (48 runs/day)
+    - cron: '*/30 * * * *'
   workflow_dispatch:
 
 
