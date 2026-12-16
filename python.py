@@ -15,7 +15,7 @@ if not API_KEYS:
     raise RuntimeError("No TomTom API keys found in environment (APIKEY1..APIKEY6).")
 
 RUN_NUMBER = int(os.environ.get("GITHUB_RUN_NUMBER", "1"))
-FETCH_INCIDENTS = (RUN_NUMBER % 8 == 1)
+FETCH_INCIDENTS = (RUN_NUMBER % 24 == 1)
 
 # Each sector automatically writes to its own separate CSV: "<Sector_Name>_TomTom_Data.csv"
 SECTORS = {
