@@ -7,7 +7,7 @@ import requests
 # Loads APIKEY1 through APIKEY6 from GitHub Secrets
 API_KEYS = [
     os.environ.get(f"APIKEY{i}", "").strip()
-    for i in range(1, 7)
+    for i in range(1, 12)
     if os.environ.get(f"APIKEY{i}", "").strip()
 ]
 
